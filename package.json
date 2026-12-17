@@ -1,0 +1,13 @@
+{
+  "name": "boxy-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BOXY — redesigned online packaging store (static site generator)",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:prod": "node src/build.mjs --prod",
+    "serve": "python3 -m http.server 8080 --directory docs"
+  },
+  "engines": { "node": ">=18" }
+}
