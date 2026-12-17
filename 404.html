@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>BOXY</title>
+<meta name="robots" content="noindex">
+<script>
+// GitHub Pages publishes this repository's root; the site itself lives in /docs/.
+// Send /<repo>/<path> to /<repo>/docs/<path>; unknown pages under /docs/ get the site's 404.
+(function () {
+  var parts = location.pathname.split('/');
+  var repo = location.hostname.slice(-10) === 'github.io' && parts[1] ? '/' + parts[1] : '';
+  var rest = location.pathname.slice(repo.length);
+  if (rest.indexOf('/docs/') === 0) location.replace(repo + '/docs/404.html');
+  else location.replace(repo + '/docs' + rest + location.search + location.hash);
+})();
+</script>
+</head>
+<body><a href="docs/">Перейти на сайт BOXY</a></body>
+</html>

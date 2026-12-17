@@ -982,7 +982,7 @@ ${field('city', '2. У якому місті (країні) ви б хотіли
 function notFound() {
   layout({
     path: '', file: '404.html', noSitemap: true, title: 'Сторінку не знайдено', desc: 'Сторінку не знайдено.',
-    extraHead: `<script>(function(){var p=location.pathname.split('/');var b=(location.hostname.slice(-10)==='github.io'&&p[1])?'/'+p[1]+'/':'/';document.write('<base href="'+b+'">');})()</script>\n`,
+    extraHead: `<script>(function(){var l=location.pathname,m=l.match(/^(.*?\\/docs\\/)/),p=l.split('/');var b=m?m[1]:(location.hostname.slice(-10)==='github.io'&&p[1])?'/'+p[1]+'/':'/';document.write('<base href="'+b+'">');})()</script>\n`,
     body: (R) => `<section class="section container" style="text-align:center;max-width:720px">
 ${rainbow('', 22).replace('<svg ', '<svg style="width:220px;margin:0 auto 24px" ')}
 <h1 class="h1">Ой, тут порожня коробка</h1>
