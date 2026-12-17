@@ -25,7 +25,7 @@ npm run serve        # http://localhost:8080
 
 ## Прев'ю
 
-**https://nevnineug.github.io/boxy/** — GitHub Pages публікує корінь гілки, тому кореневі `index.html` і `404.html` перенаправляють у `docs/` (там лежить сайт). Якщо в Settings → Pages вибрати теку `/docs`, сайт відкриватиметься без `/docs/` в адресі, нічого міняти не треба.
+**https://nevnineug.github.io/boxy/** — публікується workflow `.github/workflows/static.yml` з теки `docs/` при кожному push у гілку. Перед комітом зберіть сайт: `npm run build`.
 
 ## 1. Аудит оригіналу
 
